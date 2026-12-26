@@ -1,1 +1,1 @@
-{"streams":[{"url":"https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/clients/dash/enc/o6rq3swwr4/out/v1/6a362c145af241e5a6eb45e0729ce5e6/cenc.mpd","behaviorHints":{"notWebReady":true},"name":"SD","description":"HV:OTTE"}]}
+{"streams":[{"url":"https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/clients/dash/enc/o6rq3swwr4/out/v1/6a362c145af241e5a6eb45e0729ce5e6/cenc.mpd","behaviorHints":{"notWebReady":true},"name":"SD","description":"HV:OTTE"},{"url":"http://38.59.135.250:8001/play/a0ji/index.m3u8","behaviorHints":{"notWebReady":true},"name":"SD","description":"HV:38"}]}

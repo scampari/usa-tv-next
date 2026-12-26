@@ -1,1 +1,1 @@
-{"streams":[{"url":"http://15.204.246.24:8080/GolfChannelHD/index.m3u8","behaviorHints":{"notWebReady":true},"name":"FHD","description":"US \u00b7 HV:15"}]}
+{"streams":[{"url":"http://15.204.246.24:8080/GolfChannelHD/index.m3u8","behaviorHints":{"notWebReady":true},"name":"FHD","description":"US \u00b7 HV:15"},{"url":"http://38.59.135.250:8001/play/a0kz/index.m3u8","behaviorHints":{"notWebReady":true},"name":"SD","description":"HV:38"},{"url":"http://186.189.215.34:8999/play/a01v/index.m3u8","behaviorHints":{"notWebReady":true},"name":"FHD","description":"HV:186"}]}
